@@ -5,10 +5,10 @@ import numpy as np
 import struct
 
 MNIST_URLS = {
-    "train_images": "http://yann.lecun.com/exdb/mnist/train-images-idx3-ubyte.gz",
-    "train_labels": "http://yann.lecun.com/exdb/mnist/train-labels-idx1-ubyte.gz",
-    "test_images":  "http://yann.lecun.com/exdb/mnist/t10k-images-idx3-ubyte.gz",
-    "test_labels":  "http://yann.lecun.com/exdb/mnist/t10k-labels-idx1-ubyte.gz",
+    "traing-images-idx3-ubyte.gz": "http://yann.lecun.com/exdb/mnist/train-images-idx3-ubyte.gz",
+    "train-labels-idx1-ubyte.gz": "http://yann.lecun.com/exdb/mnist/train-labels-idx1-ubyte.gz",
+    "t10k-images-idx3-ubyte.gz":  "http://yann.lecun.com/exdb/mnist/t10k-images-idx3-ubyte.gz",
+    "t10k-labels-idx1-ubyte.gz":  "http://yann.lecun.com/exdb/mnist/t10k-labels-idx1-ubyte.gz",
 }
 
 class MnistDataLoader:
