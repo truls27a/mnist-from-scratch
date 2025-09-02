@@ -53,7 +53,7 @@ class MnistDataLoader:
             magic, n, rows, cols = struct.unpack(">IIII", f.read(16))
             assert magic == 2051, "Invalid magic number"
 
-            data = np.frombuffer(f.read(), dtype=np.uint8, offset=16)
+            data = np.frombuffer(f.read(), dtype=np.uint8)
             # Reshape the data into a 2D array of shape (N, rows * cols)
             # Normalize the data to be between 0 and 1
             return data.reshape(n, rows * cols).astype(np.float32) / 255.0
@@ -75,7 +75,7 @@ class MnistDataLoader:
             assert magic == 2049, "Invalid magic number"
 
             # Read the labels
-            labels = np.frombuffer(f.read(), dtype=np.uint8, offset=8)
+            labels = np.frombuffer(f.read(), dtype=np.uint8)
             return labels
 
     def load_data(self) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
