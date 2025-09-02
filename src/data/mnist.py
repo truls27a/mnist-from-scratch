@@ -84,10 +84,11 @@ class MnistDataLoader:
         Returns:
             Tuple of (train_images, train_labels, test_images, test_labels).
         """
-
+        # Download the data
         for file_name, download_url in MNIST_URLS.items():
             self._download(file_name, download_url)
-        
+
+        # Parse the data
         train_images = self._parse_images("train_images.gz")
         train_labels = self._parse_labels("train_labels.gz")
         test_images = self._parse_images("test_images.gz")
